@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "username": "dsaf"
+    },
+    {
+      "username": "asdf"
+    },
+    {
+      "username": "alice",
+      "password": "secret123"
+    },
+    {
+      "username": "asfd",
+      "password": "sdafa"
+    },
+    {
+      "username": "asdf",
+      "password": "asdg"
+    },
+    {
+      "username": "sfasadf",
+      "password": "234125145"
+    },
+    {
+      "username": "sfasadfsdasf",
+      "password": "284357268240-"
+    }
+  ]
+}
